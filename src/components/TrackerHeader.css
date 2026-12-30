@@ -1,0 +1,81 @@
+.tracker-header-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.tracker-header-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.tracker-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #000000;
+}
+
+.filter-arrow-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background-color: #8b92ef;
+  color: #000000;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.filter-arrow-btn:hover {
+  background-color: #7780e8;
+}
+
+.filter-arrow-btn.open {
+  transform: rotate(180deg);
+}
+
+/* Filter Dropdown Box */
+.filter-dropdown-menu {
+  position: absolute;
+  top: 48px;
+  right: 10px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+  min-width: 150px;
+}
+
+.filter-option-btn {
+  background-color: #e0e0e0;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #000000;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+.filter-option-btn:hover {
+  background-color: #d0d0d0;
+}
+
+.filter-option-btn.active {
+  background-color: #8b92ef;
+  color: #ffffff;
+}

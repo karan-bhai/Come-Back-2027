@@ -1,0 +1,189 @@
+/* पूरा होम पेज एक बॉक्स के अंदर रहेगा */
+.home-wrapper {
+  width: 100%;
+  max-width: 450px; /* मोबाइल और छोटे टैबलेट के लिए परफेक्ट साइज */
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+/* ऊपर वाला बड़ा सफेद बॉक्स */
+.hero-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.hero-year {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #000000;
+}
+
+.highlight-red {
+  color: #e60023; /* लाल रंग 'improvement' के लिए */
+}
+
+/* नीचे के 6 कार्ड्स का ग्रिड */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* मोबाइल में 1 लाइन में 2 बॉक्स */
+  gap: 18px;
+}
+
+/* एक-एक ट्रैकर कार्ड का डिज़ाइन */
+.tracker-card {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 18px;
+  padding: 30px 15px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #000000;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 110px;
+}
+
+/* माउस ले जाने या क्लिक करने पर इफेक्ट */
+.tracker-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.tracker-card:active {
+  transform: scale(0.97);
+}
+
+/* PC और बड़ी स्क्रीन के लिए (768px से बड़ी स्क्रीन पर) */
+@media (min-width: 768px) {
+  .home-wrapper {
+    max-width: 750px; /* PC पर पेज थोड़ा चौड़ा दिखेगा */
+  }
+
+  .hero-card {
+    padding: 55px 30px;
+  }
+
+  .hero-year {
+    font-size: 4.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 2rem;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(3, 1fr); /* PC पर 1 लाइन में 3 बॉक्स (2 लाइन में 6 पूरे) */
+    gap: 24px;
+  }
+
+  .tracker-card {
+    font-size: 1.35rem;
+    min-height: 130px;
+  }
+}
+
+
+/* Slider Container */
+.slider-card {
+  position: relative;
+  min-height: 185px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 36px;
+}
+
+/* Smooth fade animation jab slide badle */
+.slide-fade {
+  animation: fadeSlide 0.5s ease;
+  width: 100%;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.slide-tag {
+  background-color: #e0e7ff;
+  color: #3730a3;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.slide-main-stat {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #000000;
+}
+
+.stat-divider {
+  color: #8b92ef;
+  margin: 0 4px;
+}
+
+.slide-sub-stat {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* Neeche wale dots */
+.slider-dots {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.slider-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: none;
+  background-color: #cbd5e1;
+  cursor: pointer;
+  padding: 0;
+  transition: width 0.25s ease, background-color 0.25s ease;
+}
+
+.slider-dot.active {
+  width: 22px;
+  border-radius: 6px;
+  background-color: #8b92ef;
+}

@@ -1,0 +1,164 @@
+.wakeup-wrapper {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.wakeup-chart-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #e0f2fe;
+  border-radius: 12px;
+  padding: 16px 10px 10px 8px;
+  border-left: 3px solid #000000;
+  border-bottom: 3px solid #000000;
+}
+
+.wakeup-bars-row {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.wakeup-bar-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.wakeup-bar-track {
+  height: 145px;
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  justify-content: center;
+}
+
+.wakeup-bar-fill {
+  width: 100%;
+  max-width: 42px;
+  border-radius: 6px 6px 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 4px;
+  transition: height 0.3s ease;
+}
+
+.bar-ontime {
+  background-color: #16a34a; /* Target hit = Green */
+}
+
+.bar-late {
+  background-color: #c2410c; /* Late = Orange/Red */
+}
+
+.bar-nodata {
+  background-color: #94a3b8; /* No Data = Grey */
+}
+
+.bar-day-inside {
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.bar-time-label {
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Target & Average Line */
+.wakeup-stats-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 0.88rem;
+  color: #000000;
+}
+
+.avg-time-text {
+  color: #15803d;
+}
+
+/* Yellow Target Button */
+.big-yellow-btn {
+  width: 100%;
+  padding: 24px 20px;
+  background-color: #e2e200;
+  color: #000000;
+  border: 3px solid #ffffff;
+  border-radius: 16px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.big-yellow-btn:hover {
+  background-color: #d4d400;
+  transform: translateY(-2px);
+}
+
+.big-yellow-btn:active {
+  transform: scale(0.98);
+}
+
+/* Target Time Picker Form */
+.target-time-form {
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.target-time-form label {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.target-time-form input {
+  padding: 10px;
+  font-size: 1.1rem;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+.save-target-btn {
+  padding: 12px;
+  background-color: #16a34a;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .wakeup-wrapper {
+    max-width: 550px;
+  }
+
+  .bar-time-label {
+    font-size: 0.72rem;
+  }
+}

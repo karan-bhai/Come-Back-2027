@@ -1,0 +1,138 @@
+.body-tracker-wrapper {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.back-btn {
+  align-self: flex-start;
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.back-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.tracker-card-box {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 24px 16px 16px 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Bar Chart */
+.bar-chart-area {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 40px;
+  padding: 10px 0 20px 0;
+  min-height: 240px;
+}
+
+.bar-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.bar-count-text {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #000000;
+}
+
+.bar-track {
+  height: 180px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.bar-fill {
+  width: 75px;
+  border-radius: 4px 4px 0 0;
+  transition: height 0.35s ease;
+}
+
+.green-bar {
+  background-color: #1f9d00;
+}
+
+.red-bar {
+  background-color: #e60000;
+}
+
+.bar-label {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #000000;
+}
+
+/* Bottom Purple Strip */
+.record-range-bar {
+  background-color: #8b92ef;
+  color: #000000;
+  text-align: center;
+  font-weight: 800;
+  font-size: 1.05rem;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Big Action Buttons */
+.action-buttons-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.big-action-btn {
+  width: 100%;
+  padding: 28px 20px;
+  background-color: #5bb786;
+  color: #ffffff;
+  border: 3px solid #ffffff;
+  border-radius: 16px;
+  font-size: 1.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  text-shadow:
+    -1.5px -1.5px 0 #000,
+     1.5px -1.5px 0 #000,
+    -1.5px  1.5px 0 #000,
+     1.5px  1.5px 0 #000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.big-action-btn:hover {
+  background-color: #4ea576;
+  transform: translateY(-2px);
+}
+
+.big-action-btn:active {
+  transform: scale(0.98);
+}
+
+/* PC Responsive */
+@media (min-width: 768px) {
+  .body-tracker-wrapper {
+    max-width: 550px;
+  }
+
+  .bar-fill {
+    width: 95px;
+  }
+}

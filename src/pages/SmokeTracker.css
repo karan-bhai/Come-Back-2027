@@ -1,0 +1,266 @@
+.smoke-tracker-wrapper {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.top-bar-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.undo-btn {
+  background-color: #ffffff;
+  color: #dc2626;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.undo-btn:hover {
+  background-color: #fee2e2;
+}
+
+.filter-subtitle {
+  text-align: center;
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 14px;
+  color: #333333;
+}
+
+/* Chart Container */
+.smoke-chart-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #e0f2fe; /* Halka blue background aapke UI jaisa */
+  border-radius: 12px;
+  padding: 18px 12px;
+  border-left: 3px solid #000000;
+  border-bottom: 3px solid #000000;
+}
+
+.y-axis-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: #000000;
+  white-space: nowrap;
+}
+
+.chart-inner-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ratio-bar-wrapper {
+  width: 100%;
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-bar-text {
+  font-weight: 700;
+  color: #555555;
+  font-size: 1rem;
+}
+
+/* Stacked / Divided Bar */
+.stacked-bar {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.bar-segment {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 1.2rem;
+  transition: width 0.35s ease;
+  border-right: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.bar-segment:last-child {
+  border-right: none;
+}
+
+/* Legend below the bar */
+.brand-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background-color: rgba(255, 255, 255, 0.75);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  color: #000000;
+}
+
+.legend-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.x-axis-label {
+  text-align: center;
+  font-weight: 800;
+  font-size: 1.05rem;
+  margin-top: 10px;
+  color: #000000;
+}
+
+/* 3 Brand Buttons */
+.smoke-buttons-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.brand-action-btn {
+  width: 100%;
+  padding: 22px 24px;
+  color: #ffffff;
+  border: 3px solid #ffffff;
+  border-radius: 16px;
+  font-size: 1.6rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.brand-action-btn:hover {
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+.brand-action-btn:active {
+  transform: scale(0.98);
+}
+
+.brand-price-badge {
+  background-color: rgba(255, 255, 255, 0.25);
+  padding: 4px 12px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+}
+
+/* PC Responsive */
+@media (min-width: 768px) {
+  .smoke-tracker-wrapper {
+    max-width: 550px;
+  }
+}
+
+/* Graph timestamp badge */
+.graph-timestamp-pill {
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1e293b;
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 5px 10px;
+  border-radius: 16px;
+}
+
+/* Other Brand Button & Form */
+.other-brand-btn {
+  background-color: #0f766e;
+}
+
+.other-brand-form {
+  background-color: #ffffff;
+  padding: 14px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.other-brand-form input {
+  padding: 10px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.other-brand-form input:focus {
+  border-color: #0f766e;
+}
+
+.save-other-btn {
+  padding: 12px;
+  background-color: #0f766e;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.save-other-btn:hover {
+  background-color: #0d5f59;
+}
+
+/* History Header + Download Button */
+.history-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.history-header-row .history-title {
+  margin-bottom: 0;
+}
+
+.download-txt-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.download-txt-btn:hover {
+  background-color: #1d4ed8;
+}

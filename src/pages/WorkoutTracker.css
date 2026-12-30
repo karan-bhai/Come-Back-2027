@@ -1,0 +1,87 @@
+.workout-wrapper {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.workout-chart-area {
+  min-height: 190px;
+  padding-bottom: 14px;
+}
+
+.workout-bar-track {
+  height: 150px;
+}
+
+.today-workout-banner {
+  background-color: #8b92ef;
+  color: #000000;
+  border-radius: 12px;
+  padding: 12px 14px;
+  text-align: center;
+  margin-top: 8px;
+}
+
+.today-badge {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 3px 10px;
+  border-radius: 12px;
+  margin-bottom: 6px;
+}
+
+.today-workout-title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #000000;
+}
+
+.routine-card {
+  padding: 18px 16px;
+}
+
+.routine-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.routine-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background-color: #f8fafc;
+  border: 1.5px solid #e2e8f0;
+  font-size: 0.92rem;
+}
+
+.active-day-row {
+  background-color: #e0e7ff;
+  border-color: #4f46e5;
+}
+
+.routine-day {
+  font-weight: 800;
+  color: #000000;
+  white-space: nowrap;
+}
+
+.routine-target {
+  font-weight: 600;
+  color: #334155;
+  text-align: right;
+}
+
+@media (min-width: 768px) {
+  .workout-wrapper {
+    max-width: 550px;
+  }
+}

@@ -1,0 +1,150 @@
+.diet-tracker-wrapper {
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Legend Pill */
+.diet-legend-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 20px;
+  padding: 6px 14px;
+  margin: 0 auto 14px auto;
+  width: fit-content;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.diet-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-square {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.red-sq {
+  background-color: #ef2323;
+}
+
+.green-sq {
+  background-color: #1f9d00;
+}
+
+.legend-divider {
+  color: #94a3b8;
+}
+
+/* Graph Box */
+.diet-chart-area {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 48px;
+  background-color: #e0f2fe;
+  border-radius: 12px;
+  padding: 18px 12px 14px 12px;
+  border-left: 3px solid #000000;
+  border-bottom: 3px solid #000000;
+}
+
+.diet-bar-track {
+  height: 160px;
+}
+
+/* Buttons */
+.diet-home-btn {
+  background-color: #5bb786;
+}
+
+.diet-home-btn:hover {
+  background-color: #4ea576;
+}
+
+.diet-outside-btn {
+  background-color: #ef2323;
+}
+
+.diet-outside-btn:hover {
+  background-color: #d91c1c;
+}
+
+/* Timestamp History Card */
+.history-card {
+  padding: 18px 16px;
+}
+
+.history-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #000000;
+}
+
+.empty-history-text {
+  color: #555555;
+  font-size: 0.95rem;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 210px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.history-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8fafc;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.meal-badge {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #ffffff;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+.badge-home {
+  background-color: #1f9d00;
+}
+
+.badge-outside {
+  background-color: #ef2323;
+}
+
+.meal-timestamp {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* PC Responsive */
+@media (min-width: 768px) {
+  .diet-tracker-wrapper {
+    max-width: 550px;
+  }
+}
